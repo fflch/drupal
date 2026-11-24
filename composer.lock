@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "31598e75d6765e241a2edd2f0406ae8c",
+    "content-hash": "6d1a88aec3e569ae4b25edf88e09a540",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -252,16 +252,16 @@
         },
         {
             "name": "bower-asset/jquery",
-            "version": "4.0.0",
+            "version": "4.1.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/jquery/jquery-dist.git",
-                "reference": "cfd8e3a885dca7b406791c1eed472af9dd717e8e"
+                "url": "git@github.com:jquery/jquery-dist.git",
+                "reference": "3516edf11305012755d3ce8f7428066be8f706b3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/jquery/jquery-dist/zipball/cfd8e3a885dca7b406791c1eed472af9dd717e8e",
-                "reference": "cfd8e3a885dca7b406791c1eed472af9dd717e8e"
+                "url": "https://api.github.com/repos/jquery/jquery-dist/zipball/3516edf11305012755d3ce8f7428066be8f706b3",
+                "reference": "3516edf11305012755d3ce8f7428066be8f706b3"
             },
             "type": "bower-asset",
             "license": [
@@ -2172,6 +2172,10 @@
             ],
             "description": "Provides functionality for storing, validating and displaying international postal addresses.",
             "homepage": "http://drupal.org/project/address",
+            "keywords": [
+                "Actively maintained",
+                "Content display"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/address"
             },
@@ -2543,6 +2547,10 @@
             ],
             "description": "Replaces the Views default single- or multi-select boxes with more advanced options.",
             "homepage": "https://www.drupal.org/project/better_exposed_filters",
+            "keywords": [
+                "Actively maintained",
+                "Administration tools"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/better_exposed_filters",
                 "issues": "https://www.drupal.org/project/issues/better_exposed_filters"
@@ -2832,6 +2840,10 @@
             ],
             "description": "Override page Cache-Control header based on bubbled cacheability metadata.",
             "homepage": "https://www.drupal.org/project/cache_control_override",
+            "keywords": [
+                "Actively maintained",
+                "Performance"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/cache_control_override"
             },
@@ -3293,6 +3305,10 @@
             ],
             "description": "This plugin module adds background image to CKEditor in Drupal 8",
             "homepage": "https://www.drupal.org/project/ckeditor_bgimage",
+            "keywords": [
+                "Actively maintained",
+                "Content editing experience"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/ckeditor_bgimage"
             },
@@ -3618,7 +3634,7 @@
             "homepage": "https://www.drupal.org/project/ckeditor_markdown",
             "keywords": [
                 "Content editing experience",
-                "Minimally maintained"
+                "Unsupported"
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/ckeditor_markdown"
@@ -4852,6 +4868,9 @@
             ],
             "description": "Provides CSV as a serialization format.",
             "homepage": "https://www.drupal.org/project/csv_serialization",
+            "keywords": [
+                "Minimally maintained"
+            ],
             "support": {
                 "source": "http://cgit.drupalcode.org/csv_serialization",
                 "issues": "https://www.drupal.org/project/issues/csv_serialization"
@@ -4946,6 +4965,10 @@
             ],
             "description": "Provides a number of utility and helper APIs for Drupal developers and site builders.",
             "homepage": "https://www.drupal.org/project/ctools",
+            "keywords": [
+                "Actively maintained",
+                "Administration tools"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/ctools",
                 "issues": "https://www.drupal.org/project/issues/ctools"
@@ -7062,6 +7085,9 @@
             ],
             "description": "Provides a widget for inline management (creation, modification, removal) of referenced entities.",
             "homepage": "https://www.drupal.org/project/inline_entity_form",
+            "keywords": [
+                "Actively maintained"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/inline_entity_form"
             },
@@ -7176,6 +7202,10 @@
             ],
             "description": "Allows to include the views displays into WYSIWYG editors.",
             "homepage": "https://www.drupal.org/project/insert_view_adv",
+            "keywords": [
+                "Actively maintained",
+                "Content editing experience"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/insert_view_adv",
                 "issues": "https://drupal.org/project/issues/insert_view_adv"
@@ -7409,6 +7439,10 @@
             ],
             "description": "Provides jQuery UI library.",
             "homepage": "https://www.drupal.org/project/jquery_ui",
+            "keywords": [
+                "Developer tools",
+                "Minimally maintained"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/jquery_ui"
             },
@@ -8993,6 +9027,10 @@
             ],
             "description": "Allows users to redirect from old URLs to new URLs.",
             "homepage": "https://www.drupal.org/project/redirect",
+            "keywords": [
+                "Administration tools",
+                "Seeking co-maintainer(s)"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/redirect"
             },
@@ -9196,6 +9234,10 @@
             ],
             "description": "Automatically publish and unpublish content at specified dates and times.",
             "homepage": "https://drupal.org/project/scheduler",
+            "keywords": [
+                "Actively maintained",
+                "Administration tools"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/scheduler",
                 "issues": "https://www.drupal.org/project/issues/scheduler"
@@ -9268,6 +9310,10 @@
             ],
             "description": "Provides a generic framework for modules offering search capabilities.",
             "homepage": "https://www.drupal.org/project/search_api",
+            "keywords": [
+                "Actively maintained",
+                "Site search"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/search_api",
                 "issues": "https://www.drupal.org/project/issues/search_api",
@@ -9446,6 +9492,10 @@
             ],
             "description": "Provides a Google Maps link/map formatter for simple Text fields.",
             "homepage": "https://www.drupal.org/project/simple_gmap",
+            "keywords": [
+                "Actively maintained",
+                "Site structure"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/simple_gmap"
             },
@@ -11196,6 +11246,10 @@
             ],
             "description": "Enables the creation of webforms and questionnaires.",
             "homepage": "https://drupal.org/project/webform",
+            "keywords": [
+                "Actively maintained",
+                "Integrations"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/webform",
                 "issues": "https://www.drupal.org/project/issues/webform?version=8.x",
@@ -11262,6 +11316,10 @@
             ],
             "description": "This module is used to obtain statistics on the results of form submissions.",
             "homepage": "https://drupal.org/project/webform_analysis",
+            "keywords": [
+                "Actively maintained",
+                "Integrations"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/webform_analysis",
                 "issues": "https://www.drupal.org/project/issues/webform_analysis"
@@ -11415,6 +11473,10 @@
             ],
             "description": "Provides random strings that can be used as codes for accessing a specific webform.",
             "homepage": "https://www.drupal.org/project/webform_invitation",
+            "keywords": [
+                "Access control",
+                "Unsupported"
+            ],
             "support": {
                 "source": "http://cgit.drupalcode.org/webform_invitation",
                 "issues": "https://www.drupal.org/project/issues/webform_invitation",
@@ -11544,6 +11606,10 @@
             ],
             "description": "Provides a user interface for building and maintaining webforms.",
             "homepage": "https://www.drupal.org/project/webform",
+            "keywords": [
+                "Actively maintained",
+                "Integrations"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/webform"
             },
@@ -11665,6 +11731,10 @@
             ],
             "description": "Exports Webform submissions in the Office Open XML format.",
             "homepage": "https://www.drupal.org/project/webform_xlsx_export",
+            "keywords": [
+                "Import and export",
+                "Minimally maintained"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/webform_xlsx_export"
             },
@@ -12229,16 +12299,16 @@
         },
         {
             "name": "fflch/cem-theme",
-            "version": "1.0.6",
+            "version": "1.0.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/fflch/cem-theme.git",
-                "reference": "232a37b6ed81eadf0545e76d31892356933062ec"
+                "reference": "8d3c37ee9519fa17b68fe145a6c612036198e676"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/fflch/cem-theme/zipball/232a37b6ed81eadf0545e76d31892356933062ec",
-                "reference": "232a37b6ed81eadf0545e76d31892356933062ec",
+                "url": "https://api.github.com/repos/fflch/cem-theme/zipball/8d3c37ee9519fa17b68fe145a6c612036198e676",
+                "reference": "8d3c37ee9519fa17b68fe145a6c612036198e676",
                 "shasum": ""
             },
             "type": "drupal-theme",
@@ -12254,10 +12324,10 @@
             ],
             "support": {
                 "issues": "https://github.com/fflch/cem-theme/issues",
-                "source": "https://github.com/fflch/cem-theme/tree/1.0.6"
+                "source": "https://github.com/fflch/cem-theme/tree/1.0.7"
             },
-            "time": "2026-07-02T19:03:33+00:00",
-            "published-time": "2026-11-18T02:12:29+00:00"
+            "time": "2026-11-19T18:28:42+00:00",
+            "published-time": "2026-11-19T18:29:50+00:00"
         },
         {
             "name": "fflch/centrodametropole_breadcrumb",
@@ -13502,16 +13572,16 @@
         },
         {
             "name": "league/csv",
-            "version": "9.28.0",
+            "version": "9.28.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/csv.git",
-                "reference": "6582ace29ae09ba5b07049d40ea13eb19c8b5073"
+                "reference": "73aec103102f9675fc1f294f04ebaa37d24ee372"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/csv/zipball/6582ace29ae09ba5b07049d40ea13eb19c8b5073",
-                "reference": "6582ace29ae09ba5b07049d40ea13eb19c8b5073",
+                "url": "https://api.github.com/repos/thephpleague/csv/zipball/73aec103102f9675fc1f294f04ebaa37d24ee372",
+                "reference": "73aec103102f9675fc1f294f04ebaa37d24ee372",
                 "shasum": ""
             },
             "require": {
@@ -13589,8 +13659,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2025-12-27T15:18:42+00:00",
-            "published-time": "2025-12-27T15:21:44+00:00"
+            "time": "2026-11-22T13:53:16+00:00",
+            "published-time": "2026-11-22T14:00:44+00:00"
         },
         {
             "name": "longwave/laminas-diactoros",
@@ -14938,16 +15008,16 @@
         },
         {
             "name": "phpoffice/phpspreadsheet",
-            "version": "2.4.9",
+            "version": "2.4.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/PHPOffice/PhpSpreadsheet.git",
-                "reference": "ee4cffaf4f91e108035dcf42c5a54d6ea721bfa5"
+                "reference": "9be81b8a70f5a1e6f6269706f53dece65070e7d3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PHPOffice/PhpSpreadsheet/zipball/ee4cffaf4f91e108035dcf42c5a54d6ea721bfa5",
-                "reference": "ee4cffaf4f91e108035dcf42c5a54d6ea721bfa5",
+                "url": "https://api.github.com/repos/PHPOffice/PhpSpreadsheet/zipball/9be81b8a70f5a1e6f6269706f53dece65070e7d3",
+                "reference": "9be81b8a70f5a1e6f6269706f53dece65070e7d3",
                 "shasum": ""
             },
             "require": {
@@ -15038,10 +15108,10 @@
             ],
             "support": {
                 "issues": "https://github.com/PHPOffice/PhpSpreadsheet/issues",
-                "source": "https://github.com/PHPOffice/PhpSpreadsheet/tree/2.4.9"
+                "source": "https://github.com/PHPOffice/PhpSpreadsheet/tree/2.4.10"
             },
-            "time": "2026-11-08T05:27:03+00:00",
-            "published-time": "2026-11-08T05:32:17+00:00"
+            "time": "2026-11-22T15:42:37+00:00",
+            "published-time": "2026-11-22T18:52:37+00:00"
         },
         {
             "name": "politsin/jquery-ui-touch-punch",
