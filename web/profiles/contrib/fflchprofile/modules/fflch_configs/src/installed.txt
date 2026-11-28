@@ -96,3 +96,4 @@ field_token_value
 token_filter
 token
 mysql
+redis
