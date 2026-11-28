@@ -30,6 +30,7 @@ RUN apt-get install -y \
     php8.1-gd \
     php8.1-curl \
     php8.1-xml \
+    php8.1-redis \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
