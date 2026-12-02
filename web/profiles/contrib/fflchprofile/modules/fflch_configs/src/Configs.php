@@ -32,7 +32,7 @@ class Configs {
   /**
    * Horas de mensagens mantidas no log do banco (dblog).
    */
-  const DBLOG_MAX_AGE_HOURS = 12;
+  const DBLOG_MAX_AGE_HOURS = 168; // 7 dias
 
   /**
    * Apaga do log do banco (tabela watchdog) as mensagens mais antigas que
